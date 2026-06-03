@@ -1,0 +1,6 @@
+# Allow all search engines to index the clinical site
+User-agent: *
+Allow: /
+
+# Link to your sitemap (replace with your actual domain later)
+Sitemap: https://yourdomain.com/sitemap.xml

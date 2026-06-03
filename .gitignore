@@ -1,0 +1,133 @@
+# ==========================================
+# 1. ENVIRONMENT VARIABLES & SECRETS (CRITICAL)
+# ==========================================
+# Protects your private keys, Supabase credentials, and local settings
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+.env.staging
+.env.*.local
+
+# Allow committing an example template to GitHub
+!.env.example
+!.env.sample
+
+# ==========================================
+# 2. DEPENDENCIES & PACKAGE MANAGERS
+# ==========================================
+# Never commit the massive node_modules folder
+node_modules/
+jspm_packages/
+web_modules/
+
+# Lockfiles: Un-comment if you strictly want to ignore them (NOT recommended for apps)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# 3. BUILD OUTPUTS & CACHES
+# ==========================================
+# Vite, Next.js, Nuxt, etc. build targets
+dist/
+dist-ssr/
+build/
+.next/
+.nuxt/
+out/
+.vuepress/dist
+.cache/
+.parcel-cache/
+.turbo/
+
+# TS / JS compilation caches
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+.prettiercache
+
+# ==========================================
+# 4. OS & SYSTEM JUNK
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.Trashes
+.VolumeIcon.icns
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.fuse_hidden*
+.directory
+.Trash-*
+*.nano
+
+# ==========================================
+# 5. CODE EDITORS & IDEs
+# ==========================================
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.history/
+*.code-workspace
+
+# JetBrains (WebStorm, IntelliJ, PhpStorm)
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Vim / Emacs
+*~
+*.swp
+*.swo
+.netrwhist
+\#*\#
+.\#*
+
+# ==========================================
+# 6. TESTING & DIAGNOSTICS
+# ==========================================
+coverage/
+.nyc_output/
+cypress/screenshots/
+cypress/videos/
+.playwright/
+playwright-report/
+test-results/
+
+# ==========================================
+# 7. MISCELLANEOUS
+# ==========================================
+# Local history / backup files
+*.bak
+*.saved
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
